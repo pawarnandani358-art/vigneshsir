@@ -5,6 +5,6 @@
   Pixel is disabled until a real ID is entered. No fake ID is used.
 */
 window.SITE_CONFIG = {
-  TELEGRAM_CHANNEL_URL: "https://t.me/REPLACE_WITH_YOUR_CHANNEL",
+  TELEGRAM_CHANNEL_URL: "https://t.me/+lhsBoN7bGuJlMjhl",
   META_PIXEL_ID: "REPLACE_WITH_YOUR_META_PIXEL_ID"
 };
