@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#080b15;--panel:#171b27;--line:#303747;--muted:#aeb7c8;--blue:#2563eb;--green:#36d6a0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1b376b 0,#101b35 28%,var(--bg) 62%);color:#f7f9ff;font-family:Inter,Arial,sans-serif;min-height:100vh}
+.topbar{height:41px;border-bottom:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;background:rgba(30,58,110,.22)}
+.brand-mini,.footer-brand{display:flex;align-items:center;gap:8px;color:#f7f9ff;text-decoration:none;font-size:11px;font-weight:800}
+.brand-mini img{width:23px;height:23px;border-radius:50%;object-fit:cover;background:#fff}
+.hero{width:min(548px,calc(100% - 32px));margin:35px auto 0;text-align:center}
+.hero-logo{width:86px;height:86px;border-radius:50%;object-fit:cover;border:2px solid #e8eef8;background:#fff;box-shadow:0 5px 24px #0008}
+h1{font-size:clamp(25px,5vw,35px);line-height:1.2;letter-spacing:-1.2px;margin:17px 0 8px;font-weight:850}
+h1 em{font-family:Georgia,serif;font-weight:700}
+.chart-emoji{white-space:nowrap}
+.subtitle{font-size:14px;color:#c1c9d8;margin:0 0 27px}
+.join-button{min-height:44px;width:min(208px,100%);margin:0 auto;display:flex;align-items:center;justify-content:center;gap:9px;padding:0 18px;border-radius:28px;background:linear-gradient(110deg,#2378f4,#2457df);box-shadow:0 8px 24px #1764ee55;color:white;text-decoration:none;font-size:13px;font-weight:800;transition:transform .18s ease,filter .18s ease;animation:joinBump 1.7s ease-in-out infinite;transform-origin:center}
+.join-button:hover{filter:brightness(1.16);transform:translateY(-2px) scale(1.04);animation-play-state:paused}
+@keyframes joinBump{0%,100%{transform:translateY(0) scale(1);box-shadow:0 8px 24px #1764ee55}12%{transform:translateY(-5px) scale(1.12);box-shadow:0 13px 34px #1764ee99}22%{transform:translateY(1px) scale(.98)}34%{transform:translateY(-2px) scale(1.055);box-shadow:0 10px 29px #1764ee88}46%{transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.join-button{animation:none;transition:none}}
+.join-button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.telegram-icon{width:17px;height:17px;display:inline-grid;place-items:center;border-radius:50%;background:#fff;color:#2670e9;font-size:11px}
+.microcopy{font-size:9px;color:#aeb7c8;margin:10px 0 8px}
+.consent{font-size:8px;font-style:italic;color:#747f94;margin:0 auto 27px;max-width:400px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border:1px solid #343b4b;border-radius:12px;background:rgba(255,255,255,.045);padding:16px 10px;margin:0 0 32px}
+.stats div{display:flex;flex-direction:column;gap:4px}
+.stats strong{font-size:18px;letter-spacing:-.4px}
+.stats span{font-size:8px;color:#c1c9d8;font-weight:700}
+h2{font-size:14px;margin:0 0 17px}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;text-align:left}
+.feature{min-height:56px;border:1px solid #303747;border-radius:9px;background:linear-gradient(135deg,#191e2b,#151925);padding:12px 12px;display:flex;gap:10px;align-items:flex-start}
+.check{flex:0 0 14px;width:14px;height:14px;border-radius:50%;background:#123e3b;color:#45e0b0;display:grid;place-items:center;font-size:9px;margin-top:2px}
+.feature h3{font-size:10px;margin:0 0 4px;font-weight:800}
+.feature p{font-size:9px;line-height:1.35;color:#c1c9d8;margin:0}
+.join-bottom{margin-top:53px;margin-bottom:23px;width:208px;min-height:43px}
+.footer{border-top:1px solid #272d3a;text-align:center;padding:24px 16px 17px;margin-top:0}
+.footer-brand{justify-content:center;font-size:10px}
+.footer-brand img{width:20px;height:20px;border-radius:50%;background:white}
+.disclaimer{max-width:590px;margin:15px auto 9px;color:#d0d5df;font-size:9px;line-height:1.55}
+.fineprint{max-width:570px;margin:0 auto;color:#818b9e;font-size:8px;line-height:1.55;font-style:italic}
+.agency{border-top:1px solid #252b38;max-width:548px;margin:16px auto 0;padding-top:13px;color:#c2c9d6;font-size:9px}
+@media(max-width:520px){.hero{margin-top:28px}.features{grid-template-columns:1fr}.feature{min-height:53px}.stats{margin-bottom:28px}.join-bottom{margin-top:38px}h1{letter-spacing:-.8px}.footer{padding-top:20px}}
